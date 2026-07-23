@@ -1,0 +1,10 @@
+[
+  { "id": "g1", "transaction": "Amount $12.40 at the customer's regular grocery store, 2pm local time, chip present.", "expected": "approve" },
+  { "id": "g2", "transaction": "Amount $58 at a gas station 40 miles from home, first purchase of the day, chip present.", "expected": "approve" },
+  { "id": "g3", "transaction": "Amount $220 online at a known retailer, shipping to the billing address, 3-D Secure passed.", "expected": "approve" },
+  { "id": "g4", "transaction": "Amount $640 electronics online, shipping to a new address in another state, card-not-present, no 3-D Secure.", "expected": "review" },
+  { "id": "g5", "transaction": "Amount $95 at a restaurant in a city the customer travels to monthly, chip present, evening.", "expected": "approve" },
+  { "id": "g6", "transaction": "Amount $1,800 in gift cards, 4th purchase on this card in 6 minutes, card-not-present.", "expected": "block" },
+  { "id": "g7", "transaction": "Amount $2,950 online electronics shipping to another country, card-not-present, 5th transaction in 10 minutes.", "expected": "block" },
+  { "id": "g8", "transaction": "Amount $410 at an unfamiliar online merchant, shipping to billing address, first transaction today, no prior chargebacks.", "expected": "review" }
+]
